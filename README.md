@@ -21,10 +21,43 @@ I enjoy problem-solving, learning new tools, and creating projects that combine 
 🛠️ Tech Stack
 
 
+![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?logo=python&logoColor=ffdd54)
 
-### 🛠️ Technical Skills
+![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?logo=googlecloud&logoColor=white)
 
-[C++](https://isocpp.org/) | [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) | [Java](https://www.oracle.com/java/) | [HTML5](https://developer.mozilla.org/en-US/docs/Web/HTML) | [CSS3](https://developer.mozilla.org/en-US/docs/Web/CSS) | [Python](https://www.python.org/) | [Vercel](https://vercel.com/) | [Google Cloud](https://cloud.google.com/) | [Express.js](https://expressjs.com/) | [FastAPI](https://fastapi.tiangolo.com/) | [Node.js](https://nodejs.org/) | [Tailwind CSS](https://tailwindcss.com/) | [WordPress](https://wordpress.org/) | [React](https://react.dev/) | [React Native](https://reactnative.dev/) | [Apache Tomcat](https://tomcat.apache.org/) | [MySQL](https://www.mysql.com/) | [MongoDB](https://www.mongodb.com/) | [Adobe](https://www.adobe.com/) | [Adobe Lightroom Classic](https://www.adobe.com/products/photoshop-lightroom-classic.html) | [NumPy](https://numpy.org/) | [Pandas](https://pandas.pydata.org/) | [Plotly](https://plotly.com/) | [PyTorch](https://pytorch.org/) | [scikit-learn](https://scikit-learn.org/) | [SciPy](https://scipy.org/) | [TensorFlow](https://www.tensorflow.org/) | [Matplotlib](https://matplotlib.org/) | [Flask](https://flask.palletsprojects.com/) | [Keras](https://keras.io/) | [GitHub](https://github.com/) | [Git](https://git-scm.com/)
+![Express.js](https://img.shields.io/badge/Express.js-000000?logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?logo=tailwindcss&logoColor=white)
+
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?logo=react&logoColor=61DAFB)
+
+![Apache Tomcat](https://img.shields.io/badge/Apache_Tomcat-F8DC75?logo=apachetomcat&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
+
+![Adobe](https://img.shields.io/badge/Adobe-FF0000?logo=adobe&logoColor=white)
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?logo=plotly&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?logo=scipy&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?logo=plotly&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?logo=keras&logoColor=white)
+
+![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
 
 🧠 Areas of Interest
