@@ -20,7 +20,7 @@ I enjoy problem-solving, learning new tools, and creating projects that combine 
 
 🛠️ Tech Stack
 
-Python  Java  SQL  HTML  CSS  JavaScript  React  Flask  Keras  REST APIs  MySQL  Git  GitHub  VS Code  Power BI  Excel  Data Analysis  Machine Learning Basics  OOP  DBMS  Operating Systems  Problem Solving
+Python | Java | SQL | HTML | CSS | JavaScript | React | Flask | Keras | REST APIs | MySQL | Git | GitHub | VS Code | Power BI | Excel | Data Analysis | Machine Learning | OOP | DBMS | Operating Systems
 
 
 🧠 Areas of Interest
